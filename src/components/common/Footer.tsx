@@ -56,15 +56,15 @@ const Footer: React.FC = () => {
             <h3 className="text-lg font-semibold mb-4">Contact Information</h3>
             <div className="flex flex-col gap-3">
               <div className="flex items-center gap-2 text-primary-foreground/80 text-sm">
-                <Mail size={16} className="text-accent" />
+                <Mail size={16} className="text-accent flex-shrink-0" />
                 <span>info@motoraccidentleadpro.com</span>
               </div>
               <div className="flex items-center gap-2 text-primary-foreground/80 text-sm">
-                <Phone size={16} className="text-accent" />
+                <Phone size={16} className="text-accent flex-shrink-0" />
                 <span>1-800-LEAD-PRO</span>
               </div>
               <div className="flex items-center gap-2 text-primary-foreground/80 text-sm">
-                <MapPin size={16} className="text-accent" />
+                <MapPin size={16} className="text-accent flex-shrink-0" />
                 <span>United States</span>
               </div>
             </div>
