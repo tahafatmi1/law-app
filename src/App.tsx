@@ -1,6 +1,6 @@
 import React from 'react';
 import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-dom';
-
+import ScrollToTop from '@/components/ScrollToTop';
 import routes from './routes';
 
 // Uncomment these imports when using miaoda-auth-react for authentication
@@ -40,6 +40,7 @@ const App: React.FC = () => {
 */}
   return (
     <Router>
+      <ScrollToTop />
       <div className="flex flex-col min-h-screen">
         <main className="flex-grow">
           <Routes>
