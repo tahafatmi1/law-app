@@ -14,10 +14,18 @@ const Header: React.FC = () => {
       <nav className="max-w-7xl mx-auto px-4 xl:px-8">
         <div className="flex justify-between items-center h-20">
           <Link to="/" className="flex items-center gap-2 group">
-            <div className="w-10 h-10 bg-accent rounded-lg flex items-center justify-center transition-transform group-hover:scale-105">
+       <div className="flex items-center justify-center w-10 h-10 rounded bg-primary 
+                border-0 outline-none ring-0 focus:outline-none focus:ring-0">
+                 <img src="/images/logo/logo.png" alt="Logo"
+                  className="w-full h-full object-contain p-1 select-none pointer-events-none"/>
+                  </div>
+
+
+            {/* <div className="w-10 h-10 bg-accent rounded-lg flex items-center justify-center transition-transform group-hover:scale-105">
               <span className="text-accent-foreground font-bold text-xl">MA</span>
-            </div>
-            <span className="text-xl font-bold text-foreground">Motor Accident Lead Pro</span>
+            </div> */}
+
+            <span className="text-xl font-bold text-foreground">PUBLISHER X</span>
           </Link>
 
           <div className="hidden xl:flex items-center gap-8">

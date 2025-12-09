@@ -11,10 +11,10 @@ const Footer: React.FC = () => {
         <div className="grid grid-cols-1 xl:grid-cols-4 gap-8">
           <div>
             <div className="flex items-center gap-2 mb-4">
-              <div className="w-10 h-10 bg-accent rounded-lg flex items-center justify-center">
+              {/* <div className="w-10 h-10 bg-accent rounded-lg flex items-center justify-center">
                 <span className="text-accent-foreground font-bold text-xl">MA</span>
-              </div>
-              <span className="text-lg font-bold">Motor Accident Lead Pro</span>
+              </div> */}
+              <span className="text-lg font-bold">Publisher X</span>
             </div>
             <p className="text-primary-foreground/80 text-sm">
               Connecting law firms with high-quality motor vehicle accident cases across the United States.
@@ -61,11 +61,11 @@ const Footer: React.FC = () => {
               </div>
               <div className="flex items-center gap-2 text-primary-foreground/80 text-sm">
                 <Phone size={16} className="text-accent flex-shrink-0" />
-                <span>1-800-LEAD-PRO</span>
+                <span>1-800-PUB-X</span>
               </div>
               <div className="flex items-center gap-2 text-primary-foreground/80 text-sm">
                 <MapPin size={16} className="text-accent flex-shrink-0" />
-                <span>United States</span>
+                <span>30 N Gould St Ste R, Sheridan, WY 82801</span>
               </div>
             </div>
           </div>
@@ -73,7 +73,7 @@ const Footer: React.FC = () => {
 
         <div className="mt-12 pt-8 border-t border-primary-foreground/20 text-center">
           <p className="text-primary-foreground/60 text-sm">
-            {currentYear} Motor Accident Lead Pro
+            {currentYear} PUBLISHER X
           </p>
         </div>
       </div>

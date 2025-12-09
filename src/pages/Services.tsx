@@ -213,7 +213,7 @@ const Services: React.FC = () => {
             Ready to Grow Your Practice?
           </h2>
           <p className="text-lg text-muted-foreground mb-8">
-            Join hundreds of law firms that trust Motor Accident Lead Pro for their lead generation needs
+            Join hundreds of law firms that trust Publisher X for their lead generation needs
           </p>
           <Button asChild size="lg" className="bg-accent hover:bg-accent/90 text-accent-foreground">
             <Link to="/contact">

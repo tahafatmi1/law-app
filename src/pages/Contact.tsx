@@ -120,7 +120,7 @@ const Contact: React.FC = () => {
                       <div>
                         <h3 className="font-semibold mb-1">Location</h3>
                         <p className="text-muted-foreground text-sm">Serving law firms nationwide</p>
-                        <p className="text-muted-foreground text-sm">United States</p>
+                        <p className="text-muted-foreground text-sm">30 N Gould St Ste R, Sheridan, WY 82801 </p>
                       </div>
                     </div>
                   </CardContent>
@@ -224,7 +224,7 @@ const Contact: React.FC = () => {
                 Ready to Transform Your Practice?
               </h2>
               <p className="text-lg text-muted-foreground mb-8">
-                Join hundreds of law firms that have grown their practice with Motor Accident Lead Pro. 
+                Join hundreds of law firms that have grown their practice with Publisher X. 
                 Our team is ready to help you succeed.
               </p>
               <div className="flex flex-col xl:flex-row gap-4 justify-center">

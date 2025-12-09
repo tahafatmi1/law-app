@@ -161,7 +161,7 @@ const Home: React.FC = () => {
                   ))}
                 </div>
                 <p className="text-muted-foreground mb-6">
-                  "Motor Accident Lead Pro has transformed our practice. The quality of leads is exceptional, 
+                  "Publisher X has transformed our practice. The quality of leads is exceptional, 
                   and we've seen a 40% increase in case conversions."
                 </p>
                 <div>
@@ -197,7 +197,7 @@ const Home: React.FC = () => {
                   ))}
                 </div>
                 <p className="text-muted-foreground mb-6">
-                  "We've tried other lead generation services, but none compare to Motor Accident Lead Pro. 
+                  "We've tried other lead generation services, but none compares to Pulisher X. 
                   The ROI speaks for itself."
                 </p>
                 <div>
